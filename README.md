@@ -1,6 +1,6 @@
 # Discrete Structures Semester Project (Fall 2026)
 
-A C++ implementation of Propositional Logic and Graph Theory algorithms developed for the Discrete Structures course (Section BCS-3F)[cite: 7].
+A C++ implementation of Propositional Logic and Graph Theory algorithms developed for the Discrete Structures course (Section BCS-3F)
 
 ## Features
 
@@ -10,7 +10,7 @@ A C++ implementation of Propositional Logic and Graph Theory algorithms develope
 * **Question 2 — Graph Theory (Menu-Driven)**
   * **Part (a) Bipartite Check & Repair:** Detects bipartiteness via BFS 2-coloring, identifies odd cycles, and subdivides edges to make non-bipartite graphs bipartite.
   * **Part (b) Hamiltonian Modification:** Uses backtracking to find Hamiltonian paths/circuits and adds bipartite-preserving edges to form a circuit.
-  * **Part (c) Kruskal's MST:** Connects disconnected components, assigns edge weights, and computes the Minimum Spanning Tree using Union-Find[cite: 7].
+  * **Part (c) Kruskal's MST:** Connects disconnected components, assigns edge weights, and computes the Minimum Spanning Tree using Union-Find.
 
 ## Build & Run
 
